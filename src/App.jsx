@@ -1,11 +1,11 @@
 import { useState } from 'react'
-import DataSiswa from './Pages/DataSiswa'
+import TableSiswa from './components/TableSiswa'
 import './App.css'
 
 function App() {
   return (
     <>
-      <DataSiswa/>
+      <TableSiswa/>
     </>
   );
 }
